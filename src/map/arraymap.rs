@@ -14,7 +14,9 @@ pub enum Direction {
 }
 
 pub fn create_map() -> [[char; 5]; 5] {
-    [['*'; 5]; 5]
+    let mut map = [['*'; 5]; 5];
+    map[2][2] = 'x';
+    map
 }
 
 pub fn create_map_ehe() -> Map {
