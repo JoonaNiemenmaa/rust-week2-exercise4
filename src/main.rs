@@ -2,12 +2,12 @@ use std::io::{self, Read};
 
 mod map;
 
-use map::arraymap::create_map;
+use map::arraymap::create_map_ehe;
 
 use crate::map::arraymap::Direction;
 
 fn main() {
-    let mut map = create_map();
+    let mut map = create_map_ehe();
 
     loop {
         map.print_map();

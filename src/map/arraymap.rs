@@ -13,7 +13,11 @@ pub enum Direction {
     Left,
 }
 
-pub fn create_map() -> Map {
+pub fn create_map() -> [[char; 5]; 5] {
+    [['*'; 5]; 5]
+}
+
+pub fn create_map_ehe() -> Map {
     Map {
         width: 5,
         height: 5,
