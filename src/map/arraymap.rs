@@ -61,9 +61,12 @@ impl Map {
         for y in 0..self.height {
             for x in 0..self.width {
                 if self.x == x && self.y == y {
-                    print!("x ");
+                    print!("x");
                 } else {
-                    print!("* ");
+                    print!("*");
+                }
+                if x < self.width - 1 {
+                    print!(" ")
                 }
             }
             println!("");
